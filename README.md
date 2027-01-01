@@ -55,7 +55,7 @@ Version 1.0 – First working prototype.
 - Skill match percentage
 - Skill summary dashboard
 - Improved results display
-- 
+  
 ## Created By
 
 Lucky Singh  
