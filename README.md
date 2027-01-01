@@ -45,16 +45,17 @@ AI Resume Matcher allows users to upload their resume in PDF format and paste a 
    py -m streamlit run app.py
    ```
 
-## Current Version
+##  Version
 
 Version 1.0 – First working prototype.
 
-## Future Improvements
-
-- Matching and missing skills detection.
-- Resume improvement suggestions.
-- Improved user interface and dashboard.
-
+### Version 2.0 Features
+- Automatic matching skills detection
+- Missing skills detection
+- Skill match percentage
+- Skill summary dashboard
+- Improved results display
+- 
 ## Created By
 
 Lucky Singh  
